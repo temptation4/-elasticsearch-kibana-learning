@@ -306,5 +306,3 @@ elk-stack/
 ├── docker-compose.yml
 └── README.md
 ```
-
-# -elasticsearch-kibana-learning
